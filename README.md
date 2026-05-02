@@ -1,10 +1,12 @@
 # Voice-Wise Codex Pets
 
+[中文说明](README.zh-CN.md)
+
 Meet **Voxie**, the tiny Codex companion for the Voice-Wise workspace.
 
 Voxie was designed around our desktop VICE / LiveType project: a global-hotkey dictation overlay that lives close to the keyboard, clipboard, and everyday developer flow. The pet is a small monitor-shaped voice assistant with waveform bars, a screen face, microphone-like ears, keyboard feet, and a few quiet engineering details from the stack we use every day: Rust, JavaScript / TypeScript, Python, and desktop app craft.
 
-![Voxie base mascot](assets/voxie-base.png)
+![Voxie showcase](assets/voxie-showcase.png)
 
 ## Why Voxie Exists
 
@@ -17,7 +19,11 @@ Voice-Wise works on tools that make voice feel native on the desktop. Voxie turn
 
 ## Preview
 
-The full spritesheet includes idle, running, waving, jumping, failed, waiting, and review states.
+Voxie ships as a Codex pet spritesheet with idle, running, waving, jumping, failed, waiting, and review states.
+
+![Voxie idle animation](assets/voxie-idle.gif)
+
+For a full QA view of every state:
 
 ![Voxie contact sheet](assets/voxie-contact-sheet.png)
 
@@ -46,6 +52,8 @@ After copying, restart Codex if it was already running, then choose **Voxie** fr
 
 ```text
 assets/
+  voxie-showcase.png
+  voxie-idle.gif
   voxie-base.png
   voxie-contact-sheet.png
 pets/
@@ -53,21 +61,6 @@ pets/
     pet.json
     spritesheet.webp
 ```
-
-## 中文说明
-
-**Voxie** 是 Voice-Wise 的 Codex 小宠物，灵感来自我们的核心桌面项目 VICE / LiveType。
-
-我设计它的时候没有把它做成一个泛泛的“程序员吉祥物”，而是让它更像一个真的住在桌面工作区里的语音输入伙伴：小电脑身体、屏幕表情、顶部波形条、麦克风耳朵和键盘脚，直接对应 LiveType 的全局热键听写、剪贴板粘贴和桌面浮层体验。
-
-它身上的小细节也来自我们的日常技术栈：
-
-- 铜色齿轮：Rust / Tauri 的底层桌面能力。
-- 黄色芯片：JavaScript / TypeScript 的前端与交互层。
-- 蓝黄线缆：Python 工作流与工具脚本。
-- 波形条：Voice-Wise 最核心的语音输入身份。
-
-使用方式很简单：把 `pets/voxie` 复制到本机的 `~/.codex/pets/voxie`，然后重启 Codex 并选择 Voxie 即可。
 
 ## Credits
 
