@@ -1,0 +1,6 @@
+{
+  "id": "voxie",
+  "displayName": "Voxie",
+  "description": "A compact desktop-dictation companion for the VICE LiveType project, blending Rust, JavaScript, Python, and computer-workbench cues.",
+  "spritesheetPath": "spritesheet.webp"
+}
